@@ -80,6 +80,7 @@ Bench readings are relative, not absolute. Compare them with the limit using a m
 
 ## Related reading
 
+- [Failed radiated emissions: what to do next](https://westlakesys.com/articles/failed-radiated-emissions/)
 - [Plan for compliance from day one](https://westlakesys.com/articles/compliance-from-day-one/)
 - [Before your first board spin](https://westlakesys.com/articles/first-board-spin/)
 - [Schematic and layout review checklist](https://westlakesys.com/tools/checklists/design-review/)
