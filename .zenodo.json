@@ -1,0 +1,27 @@
+{
+  "title": "Hardware checklists: design review, bring-up, EMC, compliance and release to manufacturing",
+  "upload_type": "other",
+  "description": "Printable checklists for electronics hardware projects: schematic and layout design review, board bring-up, EMC pre-scan, antenna integration, compliance readiness, EVT/DVT/PVT and release to manufacturing. The same checklists are interactive at https://westlakesys.com/tools/.",
+  "creators": [
+    {
+      "name": "Westlake Systems"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "hardware engineering",
+    "electronics",
+    "pcb design",
+    "design review",
+    "checklist",
+    "emc",
+    "manufacturing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://westlakesys.com/tools/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
