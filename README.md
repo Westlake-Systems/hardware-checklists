@@ -1,5 +1,7 @@
 # Hardware engineering checklists
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24721777.svg)](https://doi.org/10.5281/zenodo.24721777)
+
 Checklists for electronics hardware projects, from hiring a design firm and reviewing a schematic to bring-up, EMC, certification, and the builds on the way to production.
 
 These are the checks Westlake Systems works through on its own projects, plus a few written to help with decisions around them, such as hiring a design firm. Each one is also on [westlakesys.com](https://westlakesys.com/tools/), where you can tick items off on screen or print a copy to mark up at the bench or in a review.
