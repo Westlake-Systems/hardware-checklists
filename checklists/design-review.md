@@ -64,22 +64,24 @@ Not every item applies to every board, so skip what does not fit, but decide tha
 - [ ] **3.6** Open-drain and I2C lines have one set of pull-ups per bus, sized for the bus capacitance and speed.
   Too weak and edges are slow; several sets in parallel can be too strong for the weakest driver.
 - [ ] **3.7** Logic levels agree at both ends of every connection, with level shifting where they do not.
-- [ ] **3.8** Dividers, references, and analog gain stages are calculated with component tolerances, and stay in range at the extremes.
-- [ ] **3.9** The electrical rule check is clean, each remaining warning is explained, and net names are checked for accidental merges and splits.
+- [ ] **3.8** UART TX and RX cross between the two ends, and RTS and CTS cross where flow control is used.
+  Some parts name their pins from the other side, so check the datasheet direction, not just the label.
+- [ ] **3.9** Dividers, references, and analog gain stages are calculated with component tolerances, and stay in range at the extremes.
+- [ ] **3.10** The electrical rule check is clean, each remaining warning is explained, and net names are checked for accidental merges and splits.
   Two labels on one net, or a typo that splits a net, passes most electrical rule checks.
-- [ ] **3.10** The errata for each complex part, such as a processor, FPGA, PHY, power management IC, or radio, are read for the silicon revision being bought, and every advisory that affects the board has a recorded decision.
+- [ ] **3.11** The errata for each complex part, such as a processor, FPGA, PHY, power management IC, or radio, are read for the silicon revision being bought, and every advisory that affects the board has a recorded decision.
   Errata can call for a pull-up, a series resistor, or a sequencing rule that the datasheet never mentions.
-- [ ] **3.11** Every output that controls a load, such as a FET gate, a driver enable, a DAC, or an isolator, holds a safe state from power-up until firmware takes over, including any glitch the pin is known to have at power-up.
+- [ ] **3.12** Every output that controls a load, such as a FET gate, a driver enable, a DAC, or an isolator, holds a safe state from power-up until firmware takes over, including any glitch the pin is known to have at power-up.
   DACs and isolators set their power-up and loss-of-supply states by part number or pin, and a gate with no pull-down floats until it is driven.
-- [ ] **3.12** Strap, boot, and reset pins that reach a connector, button, or debug header cannot be pulled to the wrong level during reset by whatever is attached, including a button the enclosure presses.
+- [ ] **3.13** Strap, boot, and reset pins that reach a connector, button, or debug header cannot be pulled to the wrong level during reset by whatever is attached, including a button the enclosure presses.
   A button held down by a tight case keeps the board in reset or in its bootloader, and looks like a dead board.
-- [ ] **3.13** Relays, solenoids, and motor coils have a flyback diode or clamp rated for the coil current, at the coil or at the connector when the coil is off the board.
+- [ ] **3.14** Relays, solenoids, and motor coils have a flyback diode or clamp rated for the coil current, at the coil or at the connector when the coil is off the board.
   The turn-off spike can destroy the driver, and on a cable it also radiates.
-- [ ] **3.14** Every amplifier and comparator input has a DC path for its bias current, and each amplifier is stable with its real load, such as a cable, an ADC input, or a large capacitor.
+- [ ] **3.15** Every amplifier and comparator input has a DC path for its bias current, and each amplifier is stable with its real load, such as a cable, an ADC input, or a large capacitor.
   Capacitance at the output can make a stage ring or oscillate in the product even though it looked fine on the bench; an isolation resistor usually fixes it.
-- [ ] **3.15** Each ADC input settles to the needed accuracy within the acquisition time, and noise above half the sample rate is filtered before the converter.
+- [ ] **3.16** Each ADC input settles to the needed accuracy within the acquisition time, and noise above half the sample rate is filtered before the converter.
   The small RC at the input that supplies the ADC's sampling charge is usually far too fast to count as the anti-aliasing filter.
-- [ ] **3.16** Current-sense shunts give a usable signal at the smallest current to be measured and stay in range at the largest, with Kelvin connections taken from the shunt's own pads.
+- [ ] **3.17** Current-sense shunts give a usable signal at the smallest current to be measured and stay in range at the largest, with Kelvin connections taken from the shunt's own pads.
   Sensing from the copper that carries the current adds its resistance to the reading, so the result changes with layout and load.
 
 ## 4. Protection and connectors
@@ -187,6 +189,8 @@ Not every item applies to every board, so skip what does not fit, but decide tha
 - [ ] **12.1** Schematic notes record assumptions, DNP parts, assembly options, and the reasons behind key values.
 - [ ] **12.2** The board revision is on the silkscreen or in copper.
 - [ ] **12.3** The schematic, layout, and BOM are at the same revision, and DNP parts agree across all three.
+- [ ] **12.4** Every BOM part number matches the schematic value, rating, and footprint.
+  A 1 kΩ part number on a 10 kΩ symbol passes a revision check but not this one.
 
 ## Related reading
 
