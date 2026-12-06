@@ -22,15 +22,20 @@ Choose early if you can. A manufacturer chosen before EVT can review the design 
 
 ## 2. Fit
 
-- [ ] **2.1** The manufacturer builds products like yours at your volumes, wants a project your size, and can grow with you, or you know where production goes if you outgrow it.
+- [ ] **2.1** Prototype and production needs are separated: you know whether you need a quick-turn prototype shop now or a production manufacturer, and whether one shop will handle both or how handoff works.
+  Quick-turn prototype shops optimize for speed and small runs; production CMs optimize for part sourcing, repeatable yield, and unit cost.
+- [ ] **2.2** The manufacturer builds products like yours at your volumes, wants a project your size, and can grow with you, or you know where production goes if you outgrow it.
   A small project at a large manufacturer can wait behind bigger customers.
-- [ ] **2.2** It has the processes your design needs, such as fine-pitch or BGA parts, X-ray inspection, conformal coating, RF test, or secure provisioning of keys, and a solder and cleaning process your parts can take.
+- [ ] **2.3** It has the board processes your design needs, such as fine-pitch or BGA parts, X-ray inspection, conformal coating, RF test, or secure provisioning of keys, and a solder and cleaning process your parts can take.
   Some parts, such as open-cavity sensors and microphones, are ruined by a wash process.
-- [ ] **2.3** It holds the quality certifications your market expects, such as ISO 9001, ISO 13485 for medical devices, IATF 16949 for automotive, or AS9100 for aerospace.
+- [ ] **2.4** Beyond bare board assembly, it supports the downstream capabilities you need: firmware programming, functional testing, cable or harness work, mechanical box build, labeling, and final packaging.
+  Confirm whether box build and test happen on the same floor or whether bare boards are shipped out to another shop.
+- [ ] **2.5** It holds the quality certifications your market expects, such as ISO 9001, ISO 13485 for medical devices, IATF 16949 for automotive, or AS9100 for aerospace.
   Check that each certificate is current and covers the site that will build your product.
-- [ ] **2.4** No assembly, test, or special process is subcontracted to another site without your approval.
-- [ ] **2.5** Location, time zone, language, and shipping and import costs suit how closely you need to work with it.
-- [ ] **2.6** You, or someone you trust, have visited the shortlisted manufacturer, seen the line your product would run on, and talked with customers of a similar size.
+- [ ] **2.6** No assembly, test, or special process is subcontracted to another site without your approval.
+- [ ] **2.7** Location fits how the product is built and sold: ability to visit the line when issues arise, time zones, shipping lead time, tariffs, and any country-of-origin or regulatory requirements.
+  Being able to stand beside the line during early builds or yield failures can save weeks compared with debugging over email across time zones.
+- [ ] **2.8** You, or someone you trust, have visited the shortlisted manufacturer, seen the line your product would run on, and talked with customers of a similar size.
 
 ## 3. The quote
 
@@ -46,7 +51,9 @@ Choose early if you can. A manufacturer chosen before EVT can review the design 
 
 - [ ] **4.1** A design for manufacturability review is part of quoting or the first order, and its findings come back in writing.
 - [ ] **4.2** You have a named contact on the engineering side, not only a buyer or account manager.
-- [ ] **4.3** Questions about the package are raised and answered before the build is scheduled, and nothing on the line departs from the package without your written approval.
+- [ ] **4.3** The manufacturer is willing to work closely with your engineers when issues arise: sharing photos, X-rays, and failure data quickly, and troubleshooting root cause rather than only flagging failures.
+  How fast and directly their engineers answer technical questions during quoting is usually the best preview of how they handle a troubled build.
+- [ ] **4.4** Questions about the package are raised and answered before the build is scheduled, and nothing on the line departs from the package without your written approval.
   Questions that come up while the line is running lead to rushed decisions or guesses.
 
 ## 5. Parts and inventory
@@ -65,10 +72,12 @@ Choose early if you can. A manufacturer chosen before EVT can review the design 
 - [ ] **6.1** The IPC-A-610 acceptance class is agreed, along with the inspection used, such as AOI on every board and X-ray for BGAs and other hidden joints.
   Class 2 suits most products; Class 3 costs more and is for products that must not fail in service.
 - [ ] **6.2** The test strategy is agreed: what the manufacturer tests, with which fixture, and to which limits.
-- [ ] **6.3** Test results are logged for every serial number, you get the logs, and every build comes with a yield and defect report.
+- [ ] **6.3** If the manufacturer flashes firmware or provisions keys, the exact binary version, checksum, programming fixture, and verify step are controlled and tied to the build revision.
+  An outdated image or skipped verify step can ship an entire batch of misconfigured boards.
+- [ ] **6.4** Test results are logged for every serial number, you get the logs, and every build comes with a yield and defect report.
   When yield drops or a unit comes back from the field, those records are how you find out why.
-- [ ] **6.4** Failed units have an agreed path: who analyzes them, who pays for repair or scrap, and how corrective actions are reported.
-- [ ] **6.5** The flux and cleaning process are agreed, no-clean or washed, and suit any conformal coating and high-impedance circuits on the board.
+- [ ] **6.5** Failed units have an agreed path: who analyzes them, who pays for repair or scrap, and how corrective actions are reported.
+- [ ] **6.6** The flux and cleaning process are agreed, no-clean or washed, and suit any conformal coating and high-impedance circuits on the board.
   Residue left under voltage and humidity can grow conductive paths that leak or short.
 
 ## 7. Ownership and terms
