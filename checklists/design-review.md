@@ -198,6 +198,7 @@ Not every item applies to every board, so skip what does not fit, but decide tha
 - [Before your first board spin](https://westlakesys.com/articles/first-board-spin/)
 - [What a complete manufacturing package includes](https://westlakesys.com/articles/manufacturing-package/)
 - [Antenna and RF integration checklist](https://westlakesys.com/tools/checklists/antenna-integration/)
+- [USB-C sink hardware design checklist](https://westlakesys.com/tools/checklists/usb-c-sink/)
 - [Crystal load capacitor calculator](https://westlakesys.com/tools/crystal-load-caps/)
 - [PCB trace width calculator](https://westlakesys.com/tools/trace-width/)
 - Next step: [First board bring-up checklist](board-bring-up.md)
