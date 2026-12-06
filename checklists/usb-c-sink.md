@@ -116,6 +116,7 @@ Run through it during schematic review and again before ordering boards. Skip th
 - [Voltage divider calculator](https://westlakesys.com/tools/voltage-divider/)
 - [PCB trace width calculator](https://westlakesys.com/tools/trace-width/)
 - [Schematic and layout review checklist](https://westlakesys.com/tools/checklists/design-review/)
+- [AI-designed PCB review checklist](https://westlakesys.com/tools/checklists/ai-designed-pcb/)
 - Next step: [First board bring-up checklist](board-bring-up.md)
 
 ---
