@@ -59,7 +59,7 @@ Run through it during schematic review and again before ordering boards. Skip th
 - [ ] **4.5** The product survives a PD hard reset, riding through on its battery or resetting cleanly when VBUS is lost for up to about 2 s, from the reset until 5 V returns (about 2.4 s in EPR).
   Holding up 0.5 W for 1.0 s from 9 V down to a 3.5 V regulator takes about 14.5 mF, so dead-battery and batteryless designs normally reset instead.
 - [ ] **4.6** While VBUS is at or below 0.8 V during a hard reset (for 0.66 to 1.0 s in standard range), the sink draws at most 1 mA.
-- [ ] **4.7** After a hard reset or boot, the PD stack starts on Type-C current, answers protocol messages within the response window (tSenderResponse, 27 to 50 ms), and renegotiates without entering a reset loop.
+- [ ] **4.7** After a hard reset or boot, the PD stack starts on Type-C current, answers protocol messages within tReceiverResponse (15 ms), well inside the source response timer (27 ms minimum), and renegotiates without entering a reset loop.
 - [ ] **4.8** Where PPS is used, firmware sends periodic keep-alive requests, falls back safely if an adapter lacks PPS or hard-resets, and does not require the deprecated 3.3 V minimum.
   A PPS source treats silence as a fault and hard-resets VBUS if firmware stalls mid-charge.
 
