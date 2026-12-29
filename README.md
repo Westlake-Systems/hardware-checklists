@@ -42,6 +42,29 @@ The files are plain Markdown with GitHub task lists, so you can copy a checklist
 
 The checklists are generated from the source of the website, so changes are made there and published here. Suggestions and corrections are welcome as issues.
 
+## Use from Claude Code, Cursor, or any MCP client
+
+All 12 checklists here, plus 11 hardware calculators and the compliance planner, are also served live over Streamable HTTP MCP at `https://westlakesys.com/mcp` (no API key or local install required):
+
+```bash
+claude mcp add --transport http westlake-systems https://westlakesys.com/mcp
+```
+
+Or add to `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "westlake-systems": {
+      "type": "http",
+      "url": "https://westlakesys.com/mcp"
+    }
+  }
+}
+```
+
+Server card: [https://westlakesys.com/.well-known/mcp/server-card.json](https://westlakesys.com/.well-known/mcp/server-card.json). Starter pre-flight `CLAUDE.md` / `AGENTS.md` template for AI-assisted KiCad repos: [Westlake-Systems/ai-hardware-preflight](https://github.com/Westlake-Systems/ai-hardware-preflight).
+
 ## License
 
 [CC BY 4.0](LICENSE). You may copy, adapt, and share these checklists, including commercially, as long as you credit Westlake Systems and link to the original page.
