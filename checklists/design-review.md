@@ -102,7 +102,7 @@ Not every item applies to every board, so skip what does not fit, but decide tha
 
 ## 5. Clocks and signals
 
-- [ ] **5.1** Crystal load capacitors are calculated from the crystal load capacitance and the board stray capacitance.
+- [ ] **5.1** Crystal load capacitors are calculated from the crystal load capacitance, the board stray capacitance, and the capacitance inside the chip.
   Frequency error and oscillator start-up margin both depend on it.
 - [ ] **5.2** Clock tolerance, aging, and temperature drift fit the timing budget of every protocol that uses it.
   A UART tolerates a few percent of error; a radio often needs tens of parts per million.
